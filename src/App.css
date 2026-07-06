@@ -1,0 +1,142 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f7fb;
+  color: #1f2937;
+}
+
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+header {
+  text-align: center;
+  border-bottom: 2px solid #eef4ff;
+  padding-bottom: 16px;
+  margin-bottom: 24px;
+}
+
+h1 {
+  color: #0f3d75;
+  margin-bottom: 4px;
+}
+
+h2 {
+  color: #1f2937;
+}
+
+.message {
+  background-color: #eef4ff;
+  border-left: 5px solid #1d4ed8;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.auth-section {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.form-card {
+  flex: 1;
+  min-width: 280px;
+  background-color: #f8fafc;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+input {
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+button {
+  padding: 10px 16px;
+  background-color: #1d4ed8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background-color: #0f3d75;
+}
+
+.logout-btn {
+  background-color: #64748b;
+}
+
+/* Task Form */
+.task-form {
+  flex-direction: row;
+}
+
+.task-form input {
+  flex: 1;
+}
+
+/* Task List */
+.task-list {
+  padding-left: 0;
+  list-style-type: none;
+}
+
+/* Task Item (UPDATED) */
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding: 16px;
+  background-color: #eef4ff;
+  border-left: 5px solid #1d4ed8;
+  border-radius: 8px;
+}
+
+.task-item.done {
+  border-left-color: #16a34a;
+  background-color: #f0fdf4;
+}
+
+/* Delete Button */
+.delete-btn {
+  background-color: #dc2626;
+  padding: 8px 12px;
+  border-radius: 6px;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.delete-btn:hover {
+  background-color: #991b1b;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .task-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+.task-buttons {
+  display: flex;
+  gap: 8px;
+}
