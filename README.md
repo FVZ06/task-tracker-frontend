@@ -1,5 +1,6 @@
 # Task Tracker - Full-Stack Application (Frontend)
-
+## Author
+Filiz - WEB 215 Final Project
 ## Project Description
 Task Tracker is a full-stack task management application. Users can register for an account, log in, and manage their personal tasks through a React interface. This repository contains the React frontend. The Express/MongoDB backend is in a separate repository: https://github.com/FVZ06/task-tracker-api
 
@@ -36,11 +37,16 @@ Task Tracker is a full-stack task management application. Users can register for
 5. The API runs at http://localhost:5000
 
 ## How to Run the Frontend Locally
+Important: The backend must be running first (see backend instructions above).
+
 1. Clone this repository
-2. Run `npm install`
-3. Run `npm run dev`
-4. Open http://localhost:5173 in my browser
-5. The backend must be running at the same time in a separate terminal
+2. Open a terminal in the project folder
+3. Run `npm install` to install dependencies
+4. Run `npm run dev` to start the development server
+5. Open http://localhost:5173 in your browser
+6. Register a new account, then log in to manage tasks
+
+Note: The frontend and backend must run at the same time in two separate terminals.
 
 ## Environment Variables (Backend)
 The backend requires a `.env` file with the following variables. Do not commit this file to GitHub.
@@ -51,3 +57,11 @@ The backend requires a `.env` file with the following variables. Do not commit t
 ## Known Issues / Future Improvements
 - The JWT token is stored in React state, so refreshing the page logs the user out
 - Tasks could include additional fields such as due dates or priority in the future
+
+## Project Structure (Frontend)
+- `src/App.jsx` - Main component, manages token state and conditional rendering
+- `src/Header.jsx` - App title and logout button
+- `src/RegisterForm.jsx` - New user registration
+- `src/LoginForm.jsx` - User login, stores JWT token
+- `src/TaskList.jsx` - Loads and displays tasks, handles create/update/delete
+- `src/TaskItem.jsx` - Single task with complete/incomplete toggle and delete button
